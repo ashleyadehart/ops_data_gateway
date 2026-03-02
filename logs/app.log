@@ -1,0 +1,3 @@
+2026-03-02 16:23:17,154 - INFO - Starting batch ingestion: /home/ashleyad/projects/ops_data_gateway/data/raw/leads_batch_sample.csv
+2026-03-02 16:23:17,160 - INFO - Successfully loaded file: /home/ashleyad/projects/ops_data_gateway/data/raw/leads_batch_sample.csv
+2026-03-02 16:23:17,185 - INFO - Batch ingestion successful: output=data/processed/cleaned_leads_batch_sample.csv, rows=8

@@ -1,0 +1,9 @@
+record_id,timestamp,region,status,amount,company,job_title,email
+1001,2025-01-10 09:15:00,East,Complete,2500.0,Acme Corp,Sales Manager,manager@acme.com
+1002,2025-01-11 10:30:00,West,Pending,1800.0,Beta Inc,Operations Lead,ops@beta.com
+1004,2025-01-12 14:45:00,South,Complete,,Delta Co,Engineer,eng@delta.com
+1005,2025-01-13 08:00:00,East,Complete,4100.0,Epsilon Ltd,Consultant,consult@epsilon.com
+1006,2025-01-14 16:20:00,West,Pending,2750.0,Zeta Group,Account Executive,zeta@group.com
+1008,2025-01-15 11:10:00,South,Complete,3500.0,Theta Solutions,VP Sales,theta@solutions.com
+1009,2025-01-16 12:05:00,East,Complete,2900.0,Iota Industries,Marketing Lead,iota@industries.com
+1010,2025-01-16 12:05:00,East,Complete,2900.0,Iota Industries,Marketing Lead,iota@industries.com
